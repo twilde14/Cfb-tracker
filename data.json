@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-29T21:05:43+00:00Z",
-  "range_start": "2026-11-29",
-  "range_end": "2026-12-05",
+  "generated_at": "2026-12-01T03:27:59+00:00Z",
+  "range_start": "2026-12-01",
+  "range_end": "2026-12-07",
   "games": [
     {
       "id": "401869535",
@@ -22,7 +22,7 @@
       "away_rank": null,
       "home_rank": null,
       "network": "ESPN",
-      "spread": "GASO -3.5",
+      "spread": "GASO -2.5",
       "note": null
     },
     {
@@ -66,7 +66,7 @@
       "away_rank": 8,
       "home_rank": 7,
       "network": "ABC",
-      "spread": "MIA -3",
+      "spread": "MIA -3.5",
       "note": "Neutral site \u2014 Bank of America Stadium"
     },
     {
@@ -187,7 +187,7 @@
       "away_rank": 14,
       "home_rank": 9,
       "network": "Fox",
-      "spread": "IU -13.5",
+      "spread": "IU -14",
       "note": "Neutral site \u2014 Lucas Oil Stadium"
     },
     {
