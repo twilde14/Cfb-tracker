@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-01T03:27:59+00:00Z",
-  "range_start": "2026-12-01",
-  "range_end": "2026-12-07",
+  "generated_at": "2026-12-02T11:31:05+00:00Z",
+  "range_start": "2026-12-02",
+  "range_end": "2026-12-08",
   "games": [
     {
       "id": "401869535",
@@ -30,7 +30,7 @@
       "start_utc": "2026-12-05T01:00Z",
       "away": "Texas Tech",
       "home": "Utah",
-      "away_rank": 11,
+      "away_rank": 9,
       "home_rank": 2,
       "network": "ABC",
       "spread": "UTAH -2.5",
@@ -63,8 +63,8 @@
       "start_utc": "2026-12-05T17:00Z",
       "away": "Wake Forest",
       "home": "Miami",
-      "away_rank": 8,
-      "home_rank": 7,
+      "away_rank": 7,
+      "home_rank": 6,
       "network": "ABC",
       "spread": "MIA -3.5",
       "note": "Neutral site \u2014 Bank of America Stadium"
@@ -88,7 +88,7 @@
       "away_rank": null,
       "home_rank": null,
       "network": "ESPN+",
-      "spread": null,
+      "spread": "UND -7.5",
       "note": null
     },
     {
@@ -99,7 +99,7 @@
       "away_rank": null,
       "home_rank": null,
       "network": "ESPN+",
-      "spread": null,
+      "spread": "YSU -11.5",
       "note": null
     },
     {
@@ -110,7 +110,7 @@
       "away_rank": null,
       "home_rank": null,
       "network": "ESPN2",
-      "spread": null,
+      "spread": "PV -1.5",
       "note": null
     },
     {
@@ -121,7 +121,7 @@
       "away_rank": null,
       "home_rank": null,
       "network": "ESPN+",
-      "spread": null,
+      "spread": "APSU -1.5",
       "note": null
     },
     {
@@ -132,7 +132,7 @@
       "away_rank": null,
       "home_rank": null,
       "network": "ESPN+",
-      "spread": null,
+      "spread": "SFA -16.5",
       "note": null
     },
     {
@@ -143,7 +143,7 @@
       "away_rank": null,
       "home_rank": null,
       "network": "ESPN+",
-      "spread": null,
+      "spread": "MTST -18.5",
       "note": null
     },
     {
@@ -154,7 +154,7 @@
       "away_rank": null,
       "home_rank": null,
       "network": "ESPN+",
-      "spread": null,
+      "spread": "SDST -20.5",
       "note": null
     },
     {
@@ -176,16 +176,16 @@
       "away_rank": null,
       "home_rank": null,
       "network": "ESPN+",
-      "spread": null,
+      "spread": "TAR -6.5",
       "note": null
     },
     {
       "id": "401869534",
       "start_utc": "2026-12-06T01:00Z",
-      "away": "Indiana",
-      "home": "UCLA",
+      "away": "UCLA",
+      "home": "Indiana",
       "away_rank": 14,
-      "home_rank": 9,
+      "home_rank": 11,
       "network": "Fox",
       "spread": "IU -14",
       "note": "Neutral site \u2014 Lucas Oil Stadium"
@@ -198,7 +198,7 @@
       "away_rank": null,
       "home_rank": null,
       "network": "ABC",
-      "spread": "UTSA -7.5",
+      "spread": "UTSA -7",
       "note": null
     },
     {
@@ -208,8 +208,8 @@
       "home": "South Dakota",
       "away_rank": null,
       "home_rank": null,
-      "network": "ESPN+",
-      "spread": null,
+      "network": "ESPN",
+      "spread": "SDAK -9.5",
       "note": null
     }
   ]
