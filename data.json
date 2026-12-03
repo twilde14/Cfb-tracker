@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-02T11:31:05+00:00Z",
-  "range_start": "2026-12-02",
-  "range_end": "2026-12-08",
+  "generated_at": "2026-12-03T15:31:56+00:00Z",
+  "range_start": "2026-12-03",
+  "range_end": "2026-12-09",
   "games": [
     {
       "id": "401869535",
@@ -22,7 +22,7 @@
       "away_rank": null,
       "home_rank": null,
       "network": "ESPN",
-      "spread": "GASO -2.5",
+      "spread": "GASO -3",
       "note": null
     },
     {
@@ -44,7 +44,7 @@
       "away_rank": null,
       "home_rank": null,
       "network": "CBS",
-      "spread": "BOIS -16.5",
+      "spread": "BOIS -17.5",
       "note": null
     },
     {
@@ -66,7 +66,7 @@
       "away_rank": 7,
       "home_rank": 6,
       "network": "ABC",
-      "spread": "MIA -3.5",
+      "spread": "MIA -3",
       "note": "Neutral site \u2014 Bank of America Stadium"
     },
     {
@@ -88,7 +88,7 @@
       "away_rank": null,
       "home_rank": null,
       "network": "ESPN+",
-      "spread": "UND -7.5",
+      "spread": "UND -7",
       "note": null
     },
     {
@@ -132,7 +132,7 @@
       "away_rank": null,
       "home_rank": null,
       "network": "ESPN+",
-      "spread": "SFA -16.5",
+      "spread": "SFA -15.5",
       "note": null
     },
     {
@@ -165,7 +165,7 @@
       "away_rank": 3,
       "home_rank": 1,
       "network": "ABC",
-      "spread": "UGA -9.5",
+      "spread": "UGA -8.5",
       "note": "Neutral site \u2014 Mercedes-Benz Stadium"
     },
     {
@@ -176,7 +176,7 @@
       "away_rank": null,
       "home_rank": null,
       "network": "ESPN+",
-      "spread": "TAR -6.5",
+      "spread": "TAR -7",
       "note": null
     },
     {
@@ -198,7 +198,7 @@
       "away_rank": null,
       "home_rank": null,
       "network": "ABC",
-      "spread": "UTSA -7",
+      "spread": "UTSA -6.5",
       "note": null
     },
     {
@@ -209,7 +209,7 @@
       "away_rank": null,
       "home_rank": null,
       "network": "ESPN",
-      "spread": "SDAK -9.5",
+      "spread": "SDAK -7.5",
       "note": null
     }
   ]
