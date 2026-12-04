@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-03T15:31:56+00:00Z",
-  "range_start": "2026-12-03",
-  "range_end": "2026-12-09",
+  "generated_at": "2026-12-04T21:18:50+00:00Z",
+  "range_start": "2026-12-04",
+  "range_end": "2026-12-10",
   "games": [
     {
       "id": "401869535",
@@ -11,7 +11,7 @@
       "away_rank": null,
       "home_rank": null,
       "network": "CBSSN",
-      "spread": "LIB -13.5",
+      "spread": "LIB -11.5",
       "note": null
     },
     {
@@ -22,7 +22,7 @@
       "away_rank": null,
       "home_rank": null,
       "network": "ESPN",
-      "spread": "GASO -3",
+      "spread": "GASO -3.5",
       "note": null
     },
     {
@@ -33,7 +33,7 @@
       "away_rank": 9,
       "home_rank": 2,
       "network": "ABC",
-      "spread": "UTAH -2.5",
+      "spread": "UTAH -1.5",
       "note": "Neutral site \u2014 AT&T Stadium"
     },
     {
@@ -55,7 +55,7 @@
       "away_rank": null,
       "home_rank": null,
       "network": "Fox",
-      "spread": "UNM -7",
+      "spread": "UNM -9.5",
       "note": null
     },
     {
@@ -88,7 +88,7 @@
       "away_rank": null,
       "home_rank": null,
       "network": "ESPN+",
-      "spread": "UND -7",
+      "spread": "UND -6.5",
       "note": null
     },
     {
@@ -132,7 +132,7 @@
       "away_rank": null,
       "home_rank": null,
       "network": "ESPN+",
-      "spread": "SFA -15.5",
+      "spread": "SFA -16.5",
       "note": null
     },
     {
@@ -143,7 +143,7 @@
       "away_rank": null,
       "home_rank": null,
       "network": "ESPN+",
-      "spread": "MTST -18.5",
+      "spread": "MTST -19.5",
       "note": null
     },
     {
@@ -165,7 +165,7 @@
       "away_rank": 3,
       "home_rank": 1,
       "network": "ABC",
-      "spread": "UGA -8.5",
+      "spread": "UGA -7.5",
       "note": "Neutral site \u2014 Mercedes-Benz Stadium"
     },
     {
@@ -198,7 +198,7 @@
       "away_rank": null,
       "home_rank": null,
       "network": "ABC",
-      "spread": "UTSA -6.5",
+      "spread": "UTSA -4.5",
       "note": null
     },
     {
