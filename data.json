@@ -1,63 +1,8 @@
 {
-  "generated_at": "2026-12-04T21:18:50+00:00Z",
-  "range_start": "2026-12-04",
-  "range_end": "2026-12-10",
+  "generated_at": "2026-12-05T21:04:03+00:00Z",
+  "range_start": "2026-12-05",
+  "range_end": "2026-12-11",
   "games": [
-    {
-      "id": "401869535",
-      "start_utc": "2026-12-04T23:00Z",
-      "away": "Jax State",
-      "home": "Liberty",
-      "away_rank": null,
-      "home_rank": null,
-      "network": "CBSSN",
-      "spread": "LIB -11.5",
-      "note": null
-    },
-    {
-      "id": "401869546",
-      "start_utc": "2026-12-05T00:00Z",
-      "away": "Louisiana Tech",
-      "home": "GA Southern",
-      "away_rank": null,
-      "home_rank": null,
-      "network": "ESPN",
-      "spread": "GASO -3.5",
-      "note": null
-    },
-    {
-      "id": "401869533",
-      "start_utc": "2026-12-05T01:00Z",
-      "away": "Texas Tech",
-      "home": "Utah",
-      "away_rank": 9,
-      "home_rank": 2,
-      "network": "ABC",
-      "spread": "UTAH -1.5",
-      "note": "Neutral site \u2014 AT&T Stadium"
-    },
-    {
-      "id": "401869542",
-      "start_utc": "2026-12-05T01:00Z",
-      "away": "San Diego St",
-      "home": "Boise St",
-      "away_rank": null,
-      "home_rank": null,
-      "network": "CBS",
-      "spread": "BOIS -17.5",
-      "note": null
-    },
-    {
-      "id": "401874049",
-      "start_utc": "2026-12-05T02:00Z",
-      "away": "N Dakota St",
-      "home": "New Mexico",
-      "away_rank": null,
-      "home_rank": null,
-      "network": "Fox",
-      "spread": "UNM -9.5",
-      "note": null
-    },
     {
       "id": "401858318",
       "start_utc": "2026-12-05T17:00Z",
@@ -66,7 +11,7 @@
       "away_rank": 7,
       "home_rank": 6,
       "network": "ABC",
-      "spread": "MIA -3",
+      "spread": null,
       "note": "Neutral site \u2014 Bank of America Stadium"
     },
     {
@@ -77,7 +22,7 @@
       "away_rank": null,
       "home_rank": null,
       "network": "ESPN",
-      "spread": "TOL -7.5",
+      "spread": null,
       "note": "Neutral site \u2014 Ford Field"
     },
     {
@@ -88,7 +33,7 @@
       "away_rank": null,
       "home_rank": null,
       "network": "ESPN+",
-      "spread": "UND -6.5",
+      "spread": null,
       "note": null
     },
     {
@@ -99,7 +44,7 @@
       "away_rank": null,
       "home_rank": null,
       "network": "ESPN+",
-      "spread": "YSU -11.5",
+      "spread": null,
       "note": null
     },
     {
@@ -110,7 +55,7 @@
       "away_rank": null,
       "home_rank": null,
       "network": "ESPN2",
-      "spread": "PV -1.5",
+      "spread": null,
       "note": null
     },
     {
@@ -121,7 +66,7 @@
       "away_rank": null,
       "home_rank": null,
       "network": "ESPN+",
-      "spread": "APSU -1.5",
+      "spread": null,
       "note": null
     },
     {
@@ -132,7 +77,7 @@
       "away_rank": null,
       "home_rank": null,
       "network": "ESPN+",
-      "spread": "SFA -16.5",
+      "spread": null,
       "note": null
     },
     {
@@ -143,7 +88,7 @@
       "away_rank": null,
       "home_rank": null,
       "network": "ESPN+",
-      "spread": "MTST -19.5",
+      "spread": null,
       "note": null
     },
     {
@@ -154,7 +99,7 @@
       "away_rank": null,
       "home_rank": null,
       "network": "ESPN+",
-      "spread": "SDST -20.5",
+      "spread": null,
       "note": null
     },
     {
@@ -176,7 +121,7 @@
       "away_rank": null,
       "home_rank": null,
       "network": "ESPN+",
-      "spread": "TAR -7",
+      "spread": null,
       "note": null
     },
     {
@@ -210,6 +155,17 @@
       "home_rank": null,
       "network": "ESPN",
       "spread": "SDAK -7.5",
+      "note": null
+    },
+    {
+      "id": "401934111",
+      "start_utc": "2026-12-12T02:00Z",
+      "away": "TBA",
+      "home": "TBA",
+      "away_rank": null,
+      "home_rank": null,
+      "network": "ESPN",
+      "spread": null,
       "note": null
     }
   ]
