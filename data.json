@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T02:44:19+00:00Z",
+  "generated_at": "2026-12-08T23:53:03+00:00Z",
   "range_start": "2026-12-08",
   "range_end": "2026-12-14",
   "games": [
@@ -44,7 +44,7 @@
       "away_rank": null,
       "home_rank": null,
       "network": "CBS",
-      "spread": "NAVY -1.5",
+      "spread": "NAVY -2.5",
       "note": "Neutral site \u2014 MetLife Stadium"
     },
     {
