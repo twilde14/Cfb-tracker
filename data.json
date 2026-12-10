@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-08T23:53:03+00:00Z",
-  "range_start": "2026-12-08",
-  "range_end": "2026-12-14",
+  "generated_at": "2026-12-10T03:52:07+00:00Z",
+  "range_start": "2026-12-10",
+  "range_end": "2026-12-16",
   "games": [
     {
       "id": "401934111",
@@ -11,7 +11,7 @@
       "away_rank": null,
       "home_rank": null,
       "network": "ESPN",
-      "spread": null,
+      "spread": "MTST -15.5",
       "note": null
     },
     {
@@ -22,7 +22,7 @@
       "away_rank": null,
       "home_rank": null,
       "network": "ABC",
-      "spread": null,
+      "spread": "SCST -10",
       "note": "Neutral site \u2014 Mercedes-Benz Stadium"
     },
     {
@@ -33,7 +33,7 @@
       "away_rank": null,
       "home_rank": null,
       "network": "ESPN",
-      "spread": null,
+      "spread": "SDST -13.5",
       "note": null
     },
     {
@@ -55,7 +55,7 @@
       "away_rank": null,
       "home_rank": null,
       "network": "ESPN+",
-      "spread": null,
+      "spread": "SFA -9.5",
       "note": null
     },
     {
@@ -66,8 +66,41 @@
       "away_rank": null,
       "home_rank": null,
       "network": "ESPN",
-      "spread": null,
+      "spread": "TAR -7.5",
       "note": null
+    },
+    {
+      "id": "401874403",
+      "start_utc": "2026-12-15T22:30Z",
+      "away": "Kennesaw St",
+      "home": "Tulsa",
+      "away_rank": null,
+      "home_rank": null,
+      "network": "ESPN",
+      "spread": "TLSA -7",
+      "note": "Neutral site \u2014 Cramton Bowl"
+    },
+    {
+      "id": "401874404",
+      "start_utc": "2026-12-16T02:00Z",
+      "away": "Buffalo",
+      "home": "North Texas",
+      "away_rank": null,
+      "home_rank": null,
+      "network": "ESPN",
+      "spread": "UNT -11.5",
+      "note": "Neutral site \u2014 Ford Center At The Star"
+    },
+    {
+      "id": "401932016",
+      "start_utc": "2026-12-17T00:30Z",
+      "away": "South Alabama",
+      "home": "Fresno St",
+      "away_rank": null,
+      "home_rank": null,
+      "network": "CBSSN",
+      "spread": "FRES -5.5",
+      "note": "Neutral site \u2014 Hiram Bithorn Stadium"
     }
   ]
 }
