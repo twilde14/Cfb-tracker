@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-10T03:52:07+00:00Z",
-  "range_start": "2026-12-10",
-  "range_end": "2026-12-16",
+  "generated_at": "2026-12-11T06:20:07+00:00Z",
+  "range_start": "2026-12-11",
+  "range_end": "2026-12-17",
   "games": [
     {
       "id": "401934111",
@@ -11,7 +11,7 @@
       "away_rank": null,
       "home_rank": null,
       "network": "ESPN",
-      "spread": "MTST -15.5",
+      "spread": "MTST -16.5",
       "note": null
     },
     {
@@ -22,7 +22,7 @@
       "away_rank": null,
       "home_rank": null,
       "network": "ABC",
-      "spread": "SCST -10",
+      "spread": "SCST -7.5",
       "note": "Neutral site \u2014 Mercedes-Benz Stadium"
     },
     {
@@ -44,7 +44,7 @@
       "away_rank": null,
       "home_rank": null,
       "network": "CBS",
-      "spread": "NAVY -2.5",
+      "spread": "NAVY -3",
       "note": "Neutral site \u2014 MetLife Stadium"
     },
     {
@@ -55,7 +55,7 @@
       "away_rank": null,
       "home_rank": null,
       "network": "ESPN+",
-      "spread": "SFA -9.5",
+      "spread": "SFA -10",
       "note": null
     },
     {
@@ -66,7 +66,7 @@
       "away_rank": null,
       "home_rank": null,
       "network": "ESPN",
-      "spread": "TAR -7.5",
+      "spread": "TAR -7",
       "note": null
     },
     {
