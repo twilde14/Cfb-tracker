@@ -1,63 +1,8 @@
 {
-  "generated_at": "2026-12-12T06:18:24+00:00Z",
-  "range_start": "2026-12-12",
-  "range_end": "2026-12-18",
+  "generated_at": "2026-12-13T04:59:49+00:00Z",
+  "range_start": "2026-12-13",
+  "range_end": "2026-12-19",
   "games": [
-    {
-      "id": "401874421",
-      "start_utc": "2026-12-12T17:00Z",
-      "away": "Prairie View",
-      "home": "SC State",
-      "away_rank": null,
-      "home_rank": null,
-      "network": "ABC",
-      "spread": "SCST -7",
-      "note": "Neutral site \u2014 Mercedes-Benz Stadium"
-    },
-    {
-      "id": "401934112",
-      "start_utc": "2026-12-12T17:00Z",
-      "away": "Youngstown St",
-      "home": "S Dakota St",
-      "away_rank": null,
-      "home_rank": null,
-      "network": "ESPN",
-      "spread": "SDST -13.5",
-      "note": null
-    },
-    {
-      "id": "401862844",
-      "start_utc": "2026-12-12T20:00Z",
-      "away": "Navy",
-      "home": "Army",
-      "away_rank": null,
-      "home_rank": null,
-      "network": "CBS",
-      "spread": "NAVY -3",
-      "note": "Neutral site \u2014 MetLife Stadium"
-    },
-    {
-      "id": "401934114",
-      "start_utc": "2026-12-12T20:00Z",
-      "away": "Austin Peay",
-      "home": "SF Austin",
-      "away_rank": null,
-      "home_rank": null,
-      "network": "ESPN+",
-      "spread": "SFA -10.5",
-      "note": null
-    },
-    {
-      "id": "401934113",
-      "start_utc": "2026-12-13T00:45Z",
-      "away": "South Dakota",
-      "home": "Tarleton St",
-      "away_rank": null,
-      "home_rank": null,
-      "network": "ESPN",
-      "spread": "TAR -7",
-      "note": null
-    },
     {
       "id": "401874403",
       "start_utc": "2026-12-15T22:30Z",
@@ -122,6 +67,61 @@
       "home_rank": 8,
       "network": "ESPN",
       "spread": "BYU -1.5",
+      "note": null
+    },
+    {
+      "id": "401874296",
+      "start_utc": "2026-12-19T17:00Z",
+      "away": "Iowa",
+      "home": "Tennessee",
+      "away_rank": 11,
+      "home_rank": 6,
+      "network": "ABC/ESPN",
+      "spread": "TENN -4",
+      "note": null
+    },
+    {
+      "id": "401874297",
+      "start_utc": "2026-12-19T20:30Z",
+      "away": "Boise St",
+      "home": "Texas",
+      "away_rank": 12,
+      "home_rank": 5,
+      "network": "TNT",
+      "spread": "TEX -20.5",
+      "note": null
+    },
+    {
+      "id": "401935634",
+      "start_utc": "2026-12-19T21:00Z",
+      "away": "South Dakota",
+      "home": "S Dakota St",
+      "away_rank": null,
+      "home_rank": null,
+      "network": "ABC",
+      "spread": null,
+      "note": null
+    },
+    {
+      "id": "401874298",
+      "start_utc": "2026-12-20T00:30Z",
+      "away": "Texas Tech",
+      "home": "Miami",
+      "away_rank": 10,
+      "home_rank": 7,
+      "network": "TNT",
+      "spread": "MIA -7",
+      "note": null
+    },
+    {
+      "id": "401935635",
+      "start_utc": "2026-12-20T01:00Z",
+      "away": "SF Austin",
+      "home": "Montana St",
+      "away_rank": null,
+      "home_rank": null,
+      "network": "ESPN2",
+      "spread": null,
       "note": null
     }
   ]
