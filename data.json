@@ -1,8 +1,19 @@
 {
-  "generated_at": "2026-12-13T04:59:49+00:00Z",
-  "range_start": "2026-12-13",
-  "range_end": "2026-12-19",
+  "generated_at": "2026-12-14T04:05:40+00:00Z",
+  "range_start": "2026-12-14",
+  "range_end": "2026-12-20",
   "games": [
+    {
+      "id": "401874421",
+      "start_utc": "2026-12-12T17:00Z",
+      "away": "Prairie View",
+      "home": "SC State",
+      "away_rank": null,
+      "home_rank": null,
+      "network": "ABC",
+      "spread": null,
+      "note": "Neutral site \u2014 Mercedes-Benz Stadium"
+    },
     {
       "id": "401874403",
       "start_utc": "2026-12-15T22:30Z",
@@ -44,7 +55,7 @@
       "away_rank": null,
       "home_rank": null,
       "network": "ESPN",
-      "spread": "CONN -3",
+      "spread": "CONN -2.5",
       "note": null
     },
     {
@@ -55,7 +66,7 @@
       "away_rank": null,
       "home_rank": 13,
       "network": "ESPN",
-      "spread": "ALA -13.5",
+      "spread": "ALA -14",
       "note": "Neutral site \u2014 Raymond James Stadium"
     },
     {
@@ -88,7 +99,7 @@
       "away_rank": 12,
       "home_rank": 5,
       "network": "TNT",
-      "spread": "TEX -20.5",
+      "spread": "TEX -18.5",
       "note": null
     },
     {
@@ -123,6 +134,435 @@
       "network": "ESPN2",
       "spread": null,
       "note": null
+    },
+    {
+      "id": "401874407",
+      "start_utc": "2026-12-21T16:00Z",
+      "away": "App State",
+      "home": "MTSU",
+      "away_rank": null,
+      "home_rank": null,
+      "network": "ESPN",
+      "spread": "APP -4.5",
+      "note": "Neutral site \u2014 Brooks Stadium (SC)"
+    },
+    {
+      "id": "401874408",
+      "start_utc": "2026-12-21T19:30Z",
+      "away": "W Michigan",
+      "home": "Texas St",
+      "away_rank": null,
+      "home_rank": null,
+      "network": "ESPN",
+      "spread": "TXST -12.5",
+      "note": "Neutral site \u2014 Albertsons Stadium"
+    },
+    {
+      "id": "401874409",
+      "start_utc": "2026-12-22T18:30Z",
+      "away": "Delaware",
+      "home": "Miami OH",
+      "away_rank": null,
+      "home_rank": null,
+      "network": "ESPN",
+      "spread": "DEL -3",
+      "note": "Neutral site \u2014 Juan Ram\u00f3n Loubriel Stadium"
+    },
+    {
+      "id": "401874410",
+      "start_utc": "2026-12-22T22:00Z",
+      "away": "Toledo",
+      "home": "GA Southern",
+      "away_rank": null,
+      "home_rank": null,
+      "network": "ESPN",
+      "spread": "GASO -7.5",
+      "note": "Neutral site \u2014 Acrisure Bounce House"
+    },
+    {
+      "id": "401874411",
+      "start_utc": "2026-12-23T01:30Z",
+      "away": "Arizona St",
+      "home": "Washington",
+      "away_rank": null,
+      "home_rank": 22,
+      "network": "ESPN",
+      "spread": "WASH -6",
+      "note": "Neutral site \u2014 Independence Stadium"
+    },
+    {
+      "id": "401874412",
+      "start_utc": "2026-12-23T19:00Z",
+      "away": "Louisiana",
+      "home": "Jax State",
+      "away_rank": null,
+      "home_rank": null,
+      "network": "ESPN",
+      "spread": "UL -2.5",
+      "note": "Neutral site \u2014 Caesars Superdome"
+    },
+    {
+      "id": "401874413",
+      "start_utc": "2026-12-23T22:30Z",
+      "away": "UTSA",
+      "home": "Air Force",
+      "away_rank": null,
+      "home_rank": null,
+      "network": "ESPN",
+      "spread": "AF -8.5",
+      "note": "Neutral site \u2014 Amon G. Carter Stadium"
+    },
+    {
+      "id": "401915245",
+      "start_utc": "2026-12-24T00:30Z",
+      "away": "Stanford",
+      "home": "Oregon St",
+      "away_rank": null,
+      "home_rank": null,
+      "network": "CW",
+      "spread": "ORST -2.5",
+      "note": "Neutral site \u2014 Snapdragon Stadium"
+    },
+    {
+      "id": "401874414",
+      "start_utc": "2026-12-24T02:00Z",
+      "away": "Liberty",
+      "home": "New Mexico",
+      "away_rank": null,
+      "home_rank": null,
+      "network": "ESPN",
+      "spread": "LIB -3",
+      "note": "Neutral site \u2014 Ford Center At The Star"
+    },
+    {
+      "id": "401874415",
+      "start_utc": "2026-12-24T19:30Z",
+      "away": "Wyoming",
+      "home": "Tulane",
+      "away_rank": null,
+      "home_rank": null,
+      "network": "ESPN",
+      "spread": "WYO -2.5",
+      "note": "Neutral site \u2014 University Stadium (NM)"
+    },
+    {
+      "id": "401874416",
+      "start_utc": "2026-12-25T00:00Z",
+      "away": "San Diego St",
+      "home": "UNLV",
+      "away_rank": null,
+      "home_rank": null,
+      "network": "ESPN",
+      "spread": "UNLV -2.5",
+      "note": "Neutral site \u2014 Clarence T.C. Ching Athletics Complex"
+    },
+    {
+      "id": "401874417",
+      "start_utc": "2026-12-26T17:00Z",
+      "away": "Virginia",
+      "home": "Northwestern",
+      "away_rank": null,
+      "home_rank": null,
+      "network": "ABC",
+      "spread": "NU -1.5",
+      "note": "Neutral site \u2014 Yankee Stadium"
+    },
+    {
+      "id": "401874418",
+      "start_utc": "2026-12-26T19:00Z",
+      "away": "James Madison",
+      "home": "Pitt",
+      "away_rank": null,
+      "home_rank": null,
+      "network": "ESPN",
+      "spread": "JMU -3.5",
+      "note": "Neutral site \u2014 Fenway Park"
+    },
+    {
+      "id": "401874419",
+      "start_utc": "2026-12-26T20:30Z",
+      "away": "Illinois",
+      "home": "North Carolina",
+      "away_rank": null,
+      "home_rank": null,
+      "network": "ABC",
+      "spread": "UNC -6.5",
+      "note": "Neutral site \u2014 Bank of America Stadium"
+    },
+    {
+      "id": "401874420",
+      "start_utc": "2026-12-26T22:30Z",
+      "away": "Marshall",
+      "home": "C Michigan",
+      "away_rank": null,
+      "home_rank": null,
+      "network": "ESPN",
+      "spread": "MRSH -3",
+      "note": "Neutral site \u2014 Hancock Whitney Stadium"
+    },
+    {
+      "id": "401874422",
+      "start_utc": "2026-12-27T00:30Z",
+      "away": "Minnesota",
+      "home": "UCF",
+      "away_rank": null,
+      "home_rank": null,
+      "network": "ABC",
+      "spread": "UCF -3.5",
+      "note": "Neutral site \u2014 Mountain America Stadium"
+    },
+    {
+      "id": "401874423",
+      "start_utc": "2026-12-28T19:00Z",
+      "away": "Army",
+      "home": "Virginia Tech",
+      "away_rank": null,
+      "home_rank": null,
+      "network": "ESPN",
+      "spread": "VT -3.5",
+      "note": "Neutral site \u2014 Navy-Marine Corps Memorial Stadium"
+    },
+    {
+      "id": "401915453",
+      "start_utc": "2026-12-28T22:00Z",
+      "away": "Duke",
+      "home": "Arizona",
+      "away_rank": null,
+      "home_rank": 16,
+      "network": "CW",
+      "spread": "ARIZ -4.5",
+      "note": "Neutral site \u2014 Snapdragon Stadium"
+    },
+    {
+      "id": "401874424",
+      "start_utc": "2026-12-29T19:00Z",
+      "away": "East Carolina",
+      "home": "South Carolina",
+      "away_rank": null,
+      "home_rank": null,
+      "network": "ESPN",
+      "spread": "SC -12.5",
+      "note": "Neutral site \u2014 Protective Stadium"
+    },
+    {
+      "id": "401874425",
+      "start_utc": "2026-12-29T22:30Z",
+      "away": "Oklahoma St",
+      "home": "Clemson",
+      "away_rank": null,
+      "home_rank": null,
+      "network": "ESPN",
+      "spread": "CLEM -2.5",
+      "note": "Neutral site \u2014 Camping World Stadium"
+    },
+    {
+      "id": "401874426",
+      "start_utc": "2026-12-30T02:00Z",
+      "away": "Houston",
+      "home": "Oregon",
+      "away_rank": 18,
+      "home_rank": 17,
+      "network": "ESPN",
+      "spread": "ORE -4",
+      "note": "Neutral site \u2014 Alamodome"
+    },
+    {
+      "id": "401874427",
+      "start_utc": "2026-12-30T16:30Z",
+      "away": "Louisville",
+      "home": "Auburn",
+      "away_rank": null,
+      "home_rank": 23,
+      "network": "ESPN",
+      "spread": "AUB -7.5",
+      "note": "Neutral site \u2014 EverBank Stadium"
+    },
+    {
+      "id": "401874428",
+      "start_utc": "2026-12-30T20:00Z",
+      "away": "Penn State",
+      "home": "Kentucky",
+      "away_rank": null,
+      "home_rank": 24,
+      "network": "ESPN",
+      "spread": "UK -3",
+      "note": "Neutral site \u2014 Nissan Stadium"
+    },
+    {
+      "id": "401874299",
+      "start_utc": "2026-12-31T00:30Z",
+      "away": "TBD",
+      "home": "Utah",
+      "away_rank": null,
+      "home_rank": 2,
+      "network": "TNT",
+      "spread": null,
+      "note": "Neutral site \u2014 State Farm Stadium"
+    },
+    {
+      "id": "401874429",
+      "start_utc": "2026-12-31T17:00Z",
+      "away": "Florida",
+      "home": "Nebraska",
+      "away_rank": 19,
+      "home_rank": null,
+      "network": "ESPN",
+      "spread": "FLA -3",
+      "note": "Neutral site \u2014 Raymond James Stadium"
+    },
+    {
+      "id": "401874396",
+      "start_utc": "2026-12-31T19:00Z",
+      "away": "SMU",
+      "home": "UCLA",
+      "away_rank": null,
+      "home_rank": 15,
+      "network": "CBS",
+      "spread": "UCLA -4.5",
+      "note": "Neutral site \u2014 Sun Bowl"
+    },
+    {
+      "id": "401874430",
+      "start_utc": "2026-12-31T20:45Z",
+      "away": "USC",
+      "home": "Ole Miss",
+      "away_rank": 12,
+      "home_rank": 21,
+      "network": "ESPN",
+      "spread": "USC -1.5",
+      "note": "Neutral site \u2014 Allegiant Stadium"
+    },
+    {
+      "id": "401874431",
+      "start_utc": "2027-01-01T00:30Z",
+      "away": "Baylor",
+      "home": "Missouri",
+      "away_rank": null,
+      "home_rank": null,
+      "network": "ESPN",
+      "spread": "MIZ -3",
+      "note": "Neutral site \u2014 Reliant Stadium"
+    },
+    {
+      "id": "401874320",
+      "start_utc": "2027-01-01T17:00Z",
+      "away": "TBD",
+      "home": "Notre Dame",
+      "away_rank": null,
+      "home_rank": 3,
+      "network": "TNT",
+      "spread": null,
+      "note": "Neutral site \u2014 AT&T Stadium"
+    },
+    {
+      "id": "401874342",
+      "start_utc": "2027-01-01T21:00Z",
+      "away": "TBD",
+      "home": "Georgia",
+      "away_rank": null,
+      "home_rank": 1,
+      "network": "ABC/ESPN",
+      "spread": null,
+      "note": "Neutral site \u2014 Mercedes-Benz Stadium"
+    },
+    {
+      "id": "401874321",
+      "start_utc": "2027-01-02T01:00Z",
+      "away": "TBD",
+      "home": "Wake Forest",
+      "away_rank": null,
+      "home_rank": 4,
+      "network": "ESPN",
+      "spread": null,
+      "note": "Neutral site \u2014 Rose Bowl"
+    },
+    {
+      "id": "401874432",
+      "start_utc": "2027-01-02T17:00Z",
+      "away": "Oklahoma",
+      "home": "Wisconsin",
+      "away_rank": 14,
+      "home_rank": 25,
+      "network": "ABC",
+      "spread": "OU -4",
+      "note": "Neutral site \u2014 Camping World Stadium"
+    },
+    {
+      "id": "401874433",
+      "start_utc": "2027-01-02T20:30Z",
+      "away": "Memphis",
+      "home": "Louisiana Tech",
+      "away_rank": null,
+      "home_rank": null,
+      "network": "ABC",
+      "spread": "MEM -4",
+      "note": "Neutral site \u2014 Gerald J. Ford Stadium"
+    },
+    {
+      "id": "401923399",
+      "start_utc": "2027-01-02T21:30Z",
+      "away": "Ohio",
+      "home": "N Dakota St",
+      "away_rank": null,
+      "home_rank": null,
+      "network": "CW",
+      "spread": "NDSU -10",
+      "note": "Neutral site \u2014 Casino Del Sol Stadium"
+    },
+    {
+      "id": "401874395",
+      "start_utc": "2027-01-03T00:30Z",
+      "away": "Iowa State",
+      "home": "LSU",
+      "away_rank": null,
+      "home_rank": null,
+      "network": "ABC",
+      "spread": "LSU -6.5",
+      "note": "Neutral site \u2014 Simmons Bank Liberty Stadium"
+    },
+    {
+      "id": "401934117",
+      "start_utc": "2027-01-12T00:30Z",
+      "away": "TBA",
+      "home": "TBA",
+      "away_rank": null,
+      "home_rank": null,
+      "network": "ESPN",
+      "spread": null,
+      "note": "Neutral site \u2014 FirstBank Stadium"
+    },
+    {
+      "id": "401874300",
+      "start_utc": "2027-01-15T00:30Z",
+      "away": "TBD",
+      "home": "TBD",
+      "away_rank": null,
+      "home_rank": null,
+      "network": "TNT",
+      "spread": null,
+      "note": "Neutral site \u2014 Hard Rock Stadium"
+    },
+    {
+      "id": "401874301",
+      "start_utc": "2027-01-16T00:30Z",
+      "away": "TBD",
+      "home": "TBD",
+      "away_rank": null,
+      "home_rank": null,
+      "network": "ABC/ESPN",
+      "spread": null,
+      "note": "Neutral site \u2014 Caesars Superdome"
+    },
+    {
+      "id": "401874322",
+      "start_utc": "2027-01-26T00:30Z",
+      "away": "TBD",
+      "home": "TBD",
+      "away_rank": null,
+      "home_rank": null,
+      "network": "ABC/ESPN",
+      "spread": null,
+      "note": "Neutral site \u2014 Allegiant Stadium"
     }
   ]
 }
