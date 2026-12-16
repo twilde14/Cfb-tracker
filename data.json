@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T06:17:29+00:00Z",
+  "generated_at": "2026-12-16T21:29:05+00:00Z",
   "range_start": "2026-12-16",
   "range_end": "2026-12-22",
   "games": [
@@ -11,7 +11,7 @@
       "away_rank": null,
       "home_rank": null,
       "network": "CBSSN",
-      "spread": "FRES -4",
+      "spread": "FRES -3.5",
       "note": "Neutral site \u2014 Hiram Bithorn Stadium"
     },
     {
@@ -33,7 +33,7 @@
       "away_rank": null,
       "home_rank": 13,
       "network": "ESPN",
-      "spread": "ALA -14",
+      "spread": "ALA -16.5",
       "note": "Neutral site \u2014 Raymond James Stadium"
     },
     {
@@ -143,7 +143,7 @@
       "away_rank": null,
       "home_rank": null,
       "network": "ESPN",
-      "spread": "GASO -7.5",
+      "spread": "GASO -10.5",
       "note": "Neutral site \u2014 Acrisure Bounce House"
     },
     {
