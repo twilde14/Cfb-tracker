@@ -1,30 +1,8 @@
 {
-  "generated_at": "2026-12-15T10:29:43+00:00Z",
-  "range_start": "2026-12-15",
-  "range_end": "2026-12-21",
+  "generated_at": "2026-12-16T06:17:29+00:00Z",
+  "range_start": "2026-12-16",
+  "range_end": "2026-12-22",
   "games": [
-    {
-      "id": "401874403",
-      "start_utc": "2026-12-15T22:30Z",
-      "away": "Kennesaw St",
-      "home": "Tulsa",
-      "away_rank": null,
-      "home_rank": null,
-      "network": "ESPN",
-      "spread": "TLSA -4",
-      "note": "Neutral site \u2014 Cramton Bowl"
-    },
-    {
-      "id": "401874404",
-      "start_utc": "2026-12-16T02:00Z",
-      "away": "Buffalo",
-      "home": "North Texas",
-      "away_rank": null,
-      "home_rank": null,
-      "network": "ESPN",
-      "spread": "UNT -12.5",
-      "note": "Neutral site \u2014 Ford Center At The Star"
-    },
     {
       "id": "401932016",
       "start_utc": "2026-12-17T00:30Z",
@@ -33,7 +11,7 @@
       "away_rank": null,
       "home_rank": null,
       "network": "CBSSN",
-      "spread": "FRES -4.5",
+      "spread": "FRES -4",
       "note": "Neutral site \u2014 Hiram Bithorn Stadium"
     },
     {
@@ -66,7 +44,7 @@
       "away_rank": 9,
       "home_rank": 8,
       "network": "ESPN",
-      "spread": "BYU -1.5",
+      "spread": "IU -1.5",
       "note": null
     },
     {
@@ -99,7 +77,7 @@
       "away_rank": null,
       "home_rank": null,
       "network": "ABC",
-      "spread": null,
+      "spread": "SDST -11.5",
       "note": null
     },
     {
@@ -110,7 +88,7 @@
       "away_rank": 10,
       "home_rank": 7,
       "network": "TNT",
-      "spread": "MIA -7",
+      "spread": "MIA -7.5",
       "note": null
     },
     {
@@ -121,7 +99,7 @@
       "away_rank": null,
       "home_rank": null,
       "network": "ESPN2",
-      "spread": null,
+      "spread": "MTST -7.5",
       "note": null
     },
     {
@@ -145,6 +123,39 @@
       "network": "ESPN",
       "spread": "TXST -13.5",
       "note": "Neutral site \u2014 Albertsons Stadium"
+    },
+    {
+      "id": "401874409",
+      "start_utc": "2026-12-22T18:30Z",
+      "away": "Delaware",
+      "home": "Miami OH",
+      "away_rank": null,
+      "home_rank": null,
+      "network": "ESPN",
+      "spread": "DEL -3",
+      "note": "Neutral site \u2014 Juan Ram\u00f3n Loubriel Stadium"
+    },
+    {
+      "id": "401874410",
+      "start_utc": "2026-12-22T22:00Z",
+      "away": "Toledo",
+      "home": "GA Southern",
+      "away_rank": null,
+      "home_rank": null,
+      "network": "ESPN",
+      "spread": "GASO -7.5",
+      "note": "Neutral site \u2014 Acrisure Bounce House"
+    },
+    {
+      "id": "401874411",
+      "start_utc": "2026-12-23T01:30Z",
+      "away": "Arizona St",
+      "home": "Washington",
+      "away_rank": null,
+      "home_rank": 22,
+      "network": "ESPN",
+      "spread": "WASH -6",
+      "note": "Neutral site \u2014 Independence Stadium"
     }
   ]
 }
