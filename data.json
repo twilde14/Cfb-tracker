@@ -1,19 +1,8 @@
 {
-  "generated_at": "2026-12-16T21:29:05+00:00Z",
-  "range_start": "2026-12-16",
-  "range_end": "2026-12-22",
+  "generated_at": "2026-12-17T18:10:34+00:00Z",
+  "range_start": "2026-12-17",
+  "range_end": "2026-12-23",
   "games": [
-    {
-      "id": "401932016",
-      "start_utc": "2026-12-17T00:30Z",
-      "away": "South Alabama",
-      "home": "Fresno St",
-      "away_rank": null,
-      "home_rank": null,
-      "network": "CBSSN",
-      "spread": "FRES -3.5",
-      "note": "Neutral site \u2014 Hiram Bithorn Stadium"
-    },
     {
       "id": "401874405",
       "start_utc": "2026-12-18T16:00Z",
@@ -88,7 +77,7 @@
       "away_rank": 10,
       "home_rank": 7,
       "network": "TNT",
-      "spread": "MIA -7.5",
+      "spread": "MIA -8.5",
       "note": null
     },
     {
@@ -156,6 +145,50 @@
       "network": "ESPN",
       "spread": "WASH -6",
       "note": "Neutral site \u2014 Independence Stadium"
+    },
+    {
+      "id": "401874412",
+      "start_utc": "2026-12-23T19:00Z",
+      "away": "Louisiana",
+      "home": "Jax State",
+      "away_rank": null,
+      "home_rank": null,
+      "network": "ESPN",
+      "spread": "UL -3",
+      "note": "Neutral site \u2014 Caesars Superdome"
+    },
+    {
+      "id": "401874413",
+      "start_utc": "2026-12-23T22:30Z",
+      "away": "UTSA",
+      "home": "Air Force",
+      "away_rank": null,
+      "home_rank": null,
+      "network": "ESPN",
+      "spread": "AF -8.5",
+      "note": "Neutral site \u2014 Amon G. Carter Stadium"
+    },
+    {
+      "id": "401915245",
+      "start_utc": "2026-12-24T00:30Z",
+      "away": "Stanford",
+      "home": "Oregon St",
+      "away_rank": null,
+      "home_rank": null,
+      "network": "CW",
+      "spread": "ORST -2.5",
+      "note": "Neutral site \u2014 Snapdragon Stadium"
+    },
+    {
+      "id": "401874414",
+      "start_utc": "2026-12-24T02:00Z",
+      "away": "Liberty",
+      "home": "New Mexico",
+      "away_rank": null,
+      "home_rank": null,
+      "network": "ESPN",
+      "spread": "LIB -3",
+      "note": "Neutral site \u2014 Ford Center At The Star"
     }
   ]
 }
