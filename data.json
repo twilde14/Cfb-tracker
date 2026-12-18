@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-17T18:10:34+00:00Z",
-  "range_start": "2026-12-17",
-  "range_end": "2026-12-23",
+  "generated_at": "2026-12-18T17:57:24+00:00Z",
+  "range_start": "2026-12-18",
+  "range_end": "2026-12-24",
   "games": [
     {
       "id": "401874405",
@@ -11,7 +11,7 @@
       "away_rank": null,
       "home_rank": null,
       "network": "ESPN",
-      "spread": "CONN -2.5",
+      "spread": null,
       "note": null
     },
     {
@@ -22,7 +22,7 @@
       "away_rank": null,
       "home_rank": 13,
       "network": "ESPN",
-      "spread": "ALA -16.5",
+      "spread": "ALA -14",
       "note": "Neutral site \u2014 Raymond James Stadium"
     },
     {
@@ -44,7 +44,7 @@
       "away_rank": 11,
       "home_rank": 6,
       "network": "ABC/ESPN",
-      "spread": "TENN -4.5",
+      "spread": "TENN -4",
       "note": null
     },
     {
@@ -55,7 +55,7 @@
       "away_rank": 12,
       "home_rank": 5,
       "network": "TNT",
-      "spread": "TEX -18.5",
+      "spread": "TEX -17.5",
       "note": null
     },
     {
@@ -77,7 +77,7 @@
       "away_rank": 10,
       "home_rank": 7,
       "network": "TNT",
-      "spread": "MIA -8.5",
+      "spread": "MIA -7",
       "note": null
     },
     {
@@ -99,7 +99,7 @@
       "away_rank": null,
       "home_rank": null,
       "network": "ESPN",
-      "spread": "APP -6",
+      "spread": "APP -6.5",
       "note": "Neutral site \u2014 Brooks Stadium (SC)"
     },
     {
@@ -143,7 +143,7 @@
       "away_rank": null,
       "home_rank": 22,
       "network": "ESPN",
-      "spread": "WASH -6",
+      "spread": "WASH -8.5",
       "note": "Neutral site \u2014 Independence Stadium"
     },
     {
@@ -165,7 +165,7 @@
       "away_rank": null,
       "home_rank": null,
       "network": "ESPN",
-      "spread": "AF -8.5",
+      "spread": "AF -9.5",
       "note": "Neutral site \u2014 Amon G. Carter Stadium"
     },
     {
@@ -189,6 +189,28 @@
       "network": "ESPN",
       "spread": "LIB -3",
       "note": "Neutral site \u2014 Ford Center At The Star"
+    },
+    {
+      "id": "401874415",
+      "start_utc": "2026-12-24T19:30Z",
+      "away": "Wyoming",
+      "home": "Tulane",
+      "away_rank": null,
+      "home_rank": null,
+      "network": "ESPN",
+      "spread": "WYO -2.5",
+      "note": "Neutral site \u2014 University Stadium (NM)"
+    },
+    {
+      "id": "401874416",
+      "start_utc": "2026-12-25T00:00Z",
+      "away": "San Diego St",
+      "home": "UNLV",
+      "away_rank": null,
+      "home_rank": null,
+      "network": "ESPN",
+      "spread": "UNLV -2.5",
+      "note": "Neutral site \u2014 Clarence T.C. Ching Athletics Complex"
     }
   ]
 }
