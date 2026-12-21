@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-20T17:35:00+00:00Z",
-  "range_start": "2026-12-20",
-  "range_end": "2026-12-26",
+  "generated_at": "2026-12-21T21:24:34+00:00Z",
+  "range_start": "2026-12-21",
+  "range_end": "2026-12-27",
   "games": [
     {
       "id": "401874407",
@@ -11,7 +11,7 @@
       "away_rank": null,
       "home_rank": null,
       "network": "ESPN",
-      "spread": "APP -7",
+      "spread": null,
       "note": "Neutral site \u2014 Brooks Stadium (SC)"
     },
     {
@@ -22,7 +22,7 @@
       "away_rank": null,
       "home_rank": null,
       "network": "ESPN",
-      "spread": "TXST -13.5",
+      "spread": null,
       "note": "Neutral site \u2014 Albertsons Stadium"
     },
     {
@@ -33,7 +33,7 @@
       "away_rank": null,
       "home_rank": null,
       "network": "ESPN",
-      "spread": "DEL -3",
+      "spread": "DEL -2.5",
       "note": "Neutral site \u2014 Juan Ram\u00f3n Loubriel Stadium"
     },
     {
@@ -55,7 +55,7 @@
       "away_rank": null,
       "home_rank": 22,
       "network": "ESPN",
-      "spread": "WASH -8.5",
+      "spread": "WASH -9.5",
       "note": "Neutral site \u2014 Independence Stadium"
     },
     {
@@ -99,7 +99,7 @@
       "away_rank": null,
       "home_rank": null,
       "network": "ESPN",
-      "spread": "LIB -3",
+      "spread": "LIB -3.5",
       "note": "Neutral site \u2014 Ford Center At The Star"
     },
     {
@@ -110,7 +110,7 @@
       "away_rank": null,
       "home_rank": null,
       "network": "ESPN",
-      "spread": "WYO -2.5",
+      "spread": "WYO -1.5",
       "note": "Neutral site \u2014 University Stadium (NM)"
     },
     {
@@ -143,7 +143,7 @@
       "away_rank": null,
       "home_rank": null,
       "network": "ESPN",
-      "spread": "JMU -5.5",
+      "spread": "JMU -4.5",
       "note": "Neutral site \u2014 Fenway Park"
     },
     {
