@@ -1,30 +1,8 @@
 {
-  "generated_at": "2026-12-21T21:24:34+00:00Z",
-  "range_start": "2026-12-21",
-  "range_end": "2026-12-27",
+  "generated_at": "2026-12-22T19:46:29+00:00Z",
+  "range_start": "2026-12-22",
+  "range_end": "2026-12-28",
   "games": [
-    {
-      "id": "401874407",
-      "start_utc": "2026-12-21T16:00Z",
-      "away": "App State",
-      "home": "MTSU",
-      "away_rank": null,
-      "home_rank": null,
-      "network": "ESPN",
-      "spread": null,
-      "note": "Neutral site \u2014 Brooks Stadium (SC)"
-    },
-    {
-      "id": "401874408",
-      "start_utc": "2026-12-21T19:30Z",
-      "away": "W Michigan",
-      "home": "Texas St",
-      "away_rank": null,
-      "home_rank": null,
-      "network": "ESPN",
-      "spread": null,
-      "note": "Neutral site \u2014 Albertsons Stadium"
-    },
     {
       "id": "401874409",
       "start_utc": "2026-12-22T18:30Z",
@@ -33,7 +11,7 @@
       "away_rank": null,
       "home_rank": null,
       "network": "ESPN",
-      "spread": "DEL -2.5",
+      "spread": null,
       "note": "Neutral site \u2014 Juan Ram\u00f3n Loubriel Stadium"
     },
     {
@@ -178,6 +156,28 @@
       "network": "ABC",
       "spread": "UCF -3",
       "note": "Neutral site \u2014 Mountain America Stadium"
+    },
+    {
+      "id": "401874423",
+      "start_utc": "2026-12-28T19:00Z",
+      "away": "Army",
+      "home": "Virginia Tech",
+      "away_rank": null,
+      "home_rank": null,
+      "network": "ESPN",
+      "spread": "VT -2.5",
+      "note": "Neutral site \u2014 Navy-Marine Corps Memorial Stadium"
+    },
+    {
+      "id": "401915453",
+      "start_utc": "2026-12-28T22:00Z",
+      "away": "Duke",
+      "home": "Arizona",
+      "away_rank": null,
+      "home_rank": 16,
+      "network": "CW",
+      "spread": "ARIZ -5.5",
+      "note": "Neutral site \u2014 Snapdragon Stadium"
     }
   ]
 }
