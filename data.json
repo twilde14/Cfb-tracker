@@ -1,30 +1,8 @@
 {
-  "generated_at": "2026-12-24T19:21:11+00:00Z",
-  "range_start": "2026-12-24",
-  "range_end": "2026-12-30",
+  "generated_at": "2026-12-25T19:09:19+00:00Z",
+  "range_start": "2026-12-25",
+  "range_end": "2026-12-31",
   "games": [
-    {
-      "id": "401874415",
-      "start_utc": "2026-12-24T19:30Z",
-      "away": "Wyoming",
-      "home": "Tulane",
-      "away_rank": null,
-      "home_rank": null,
-      "network": "ESPN",
-      "spread": "WYO -1.5",
-      "note": "Neutral site \u2014 University Stadium (NM)"
-    },
-    {
-      "id": "401874416",
-      "start_utc": "2026-12-25T00:00Z",
-      "away": "San Diego St",
-      "home": "UNLV",
-      "away_rank": null,
-      "home_rank": null,
-      "network": "ESPN",
-      "spread": "UNLV -5.5",
-      "note": "Neutral site \u2014 Clarence T.C. Ching Athletics Complex"
-    },
     {
       "id": "401874417",
       "start_utc": "2026-12-26T17:00Z",
@@ -55,7 +33,7 @@
       "away_rank": null,
       "home_rank": null,
       "network": "ABC",
-      "spread": "UNC -6.5",
+      "spread": "UNC -7",
       "note": "Neutral site \u2014 Bank of America Stadium"
     },
     {
@@ -110,7 +88,7 @@
       "away_rank": null,
       "home_rank": null,
       "network": "ESPN",
-      "spread": "SC -14.5",
+      "spread": "SC -15.5",
       "note": "Neutral site \u2014 Protective Stadium"
     },
     {
@@ -167,6 +145,50 @@
       "network": "TNT",
       "spread": "MIA -1.5",
       "note": "Neutral site \u2014 State Farm Stadium"
+    },
+    {
+      "id": "401874429",
+      "start_utc": "2026-12-31T17:00Z",
+      "away": "Florida",
+      "home": "Nebraska",
+      "away_rank": 19,
+      "home_rank": null,
+      "network": "ESPN",
+      "spread": "FLA -3",
+      "note": "Neutral site \u2014 Raymond James Stadium"
+    },
+    {
+      "id": "401874396",
+      "start_utc": "2026-12-31T19:00Z",
+      "away": "SMU",
+      "home": "UCLA",
+      "away_rank": null,
+      "home_rank": 15,
+      "network": "CBS",
+      "spread": "UCLA -4.5",
+      "note": "Neutral site \u2014 Sun Bowl"
+    },
+    {
+      "id": "401874430",
+      "start_utc": "2026-12-31T20:45Z",
+      "away": "USC",
+      "home": "Ole Miss",
+      "away_rank": 12,
+      "home_rank": 21,
+      "network": "ESPN",
+      "spread": "USC -1.5",
+      "note": "Neutral site \u2014 Allegiant Stadium"
+    },
+    {
+      "id": "401874431",
+      "start_utc": "2027-01-01T00:30Z",
+      "away": "Baylor",
+      "home": "Missouri",
+      "away_rank": null,
+      "home_rank": null,
+      "network": "ESPN",
+      "spread": "MIZ -3",
+      "note": "Neutral site \u2014 Reliant Stadium"
     }
   ]
 }
