@@ -1,63 +1,8 @@
 {
-  "generated_at": "2026-12-26T17:54:08+00:00Z",
-  "range_start": "2026-12-26",
-  "range_end": "2027-01-01",
+  "generated_at": "2026-12-27T18:19:03+00:00Z",
+  "range_start": "2026-12-27",
+  "range_end": "2027-01-02",
   "games": [
-    {
-      "id": "401874417",
-      "start_utc": "2026-12-26T17:00Z",
-      "away": "Virginia",
-      "home": "Northwestern",
-      "away_rank": null,
-      "home_rank": null,
-      "network": "ABC",
-      "spread": null,
-      "note": "Neutral site \u2014 Yankee Stadium"
-    },
-    {
-      "id": "401874418",
-      "start_utc": "2026-12-26T19:00Z",
-      "away": "James Madison",
-      "home": "Pitt",
-      "away_rank": null,
-      "home_rank": null,
-      "network": "ESPN",
-      "spread": "JMU -10",
-      "note": "Neutral site \u2014 Fenway Park"
-    },
-    {
-      "id": "401874419",
-      "start_utc": "2026-12-26T20:30Z",
-      "away": "Illinois",
-      "home": "North Carolina",
-      "away_rank": null,
-      "home_rank": null,
-      "network": "ABC",
-      "spread": "UNC -7.5",
-      "note": "Neutral site \u2014 Bank of America Stadium"
-    },
-    {
-      "id": "401874420",
-      "start_utc": "2026-12-26T22:30Z",
-      "away": "Marshall",
-      "home": "C Michigan",
-      "away_rank": null,
-      "home_rank": null,
-      "network": "ESPN",
-      "spread": "MRSH -4.5",
-      "note": "Neutral site \u2014 Hancock Whitney Stadium"
-    },
-    {
-      "id": "401874422",
-      "start_utc": "2026-12-27T00:30Z",
-      "away": "Minnesota",
-      "home": "UCF",
-      "away_rank": null,
-      "home_rank": null,
-      "network": "ABC",
-      "spread": "UCF -3.5",
-      "note": "Neutral site \u2014 Mountain America Stadium"
-    },
     {
       "id": "401874423",
       "start_utc": "2026-12-28T19:00Z",
@@ -66,7 +11,7 @@
       "away_rank": null,
       "home_rank": null,
       "network": "ESPN",
-      "spread": "VT -1.5",
+      "spread": "ARMY -2.5",
       "note": "Neutral site \u2014 Navy-Marine Corps Memorial Stadium"
     },
     {
@@ -77,7 +22,7 @@
       "away_rank": null,
       "home_rank": 16,
       "network": "CW",
-      "spread": "ARIZ -6.5",
+      "spread": "ARIZ -7",
       "note": "Neutral site \u2014 Snapdragon Stadium"
     },
     {
@@ -88,7 +33,7 @@
       "away_rank": null,
       "home_rank": null,
       "network": "ESPN",
-      "spread": "SC -15.5",
+      "spread": "SC -14.5",
       "note": "Neutral site \u2014 Protective Stadium"
     },
     {
@@ -132,7 +77,7 @@
       "away_rank": null,
       "home_rank": 24,
       "network": "ESPN",
-      "spread": "UK -3",
+      "spread": "UK -3.5",
       "note": "Neutral site \u2014 Nissan Stadium"
     },
     {
@@ -154,7 +99,7 @@
       "away_rank": 19,
       "home_rank": null,
       "network": "ESPN",
-      "spread": "FLA -3",
+      "spread": "FLA -2.5",
       "note": "Neutral site \u2014 Raymond James Stadium"
     },
     {
@@ -165,7 +110,7 @@
       "away_rank": null,
       "home_rank": 15,
       "network": "CBS",
-      "spread": "UCLA -6",
+      "spread": "UCLA -6.5",
       "note": "Neutral site \u2014 Sun Bowl"
     },
     {
@@ -222,6 +167,50 @@
       "network": "ESPN",
       "spread": "TEX -3",
       "note": "Neutral site \u2014 Rose Bowl"
+    },
+    {
+      "id": "401874432",
+      "start_utc": "2027-01-02T17:00Z",
+      "away": "Oklahoma",
+      "home": "Wisconsin",
+      "away_rank": 14,
+      "home_rank": 25,
+      "network": "ABC",
+      "spread": "OU -3",
+      "note": "Neutral site \u2014 Camping World Stadium"
+    },
+    {
+      "id": "401874433",
+      "start_utc": "2027-01-02T20:30Z",
+      "away": "Memphis",
+      "home": "Louisiana Tech",
+      "away_rank": null,
+      "home_rank": null,
+      "network": "ABC",
+      "spread": "MEM -8.5",
+      "note": "Neutral site \u2014 Gerald J. Ford Stadium"
+    },
+    {
+      "id": "401923399",
+      "start_utc": "2027-01-02T21:30Z",
+      "away": "Ohio",
+      "home": "N Dakota St",
+      "away_rank": null,
+      "home_rank": null,
+      "network": "CW",
+      "spread": "NDSU -10",
+      "note": "Neutral site \u2014 Casino Del Sol Stadium"
+    },
+    {
+      "id": "401874395",
+      "start_utc": "2027-01-03T00:30Z",
+      "away": "Iowa State",
+      "home": "LSU",
+      "away_rank": null,
+      "home_rank": null,
+      "network": "ABC",
+      "spread": "LSU -7",
+      "note": "Neutral site \u2014 Simmons Bank Liberty Stadium"
     }
   ]
 }
