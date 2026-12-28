@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-27T18:19:03+00:00Z",
-  "range_start": "2026-12-27",
-  "range_end": "2027-01-02",
+  "generated_at": "2026-12-28T23:09:21+00:00Z",
+  "range_start": "2026-12-28",
+  "range_end": "2027-01-03",
   "games": [
     {
       "id": "401874423",
@@ -11,7 +11,7 @@
       "away_rank": null,
       "home_rank": null,
       "network": "ESPN",
-      "spread": "ARMY -2.5",
+      "spread": null,
       "note": "Neutral site \u2014 Navy-Marine Corps Memorial Stadium"
     },
     {
@@ -22,7 +22,7 @@
       "away_rank": null,
       "home_rank": 16,
       "network": "CW",
-      "spread": "ARIZ -7",
+      "spread": null,
       "note": "Neutral site \u2014 Snapdragon Stadium"
     },
     {
@@ -33,7 +33,7 @@
       "away_rank": null,
       "home_rank": null,
       "network": "ESPN",
-      "spread": "SC -14.5",
+      "spread": "SC -14",
       "note": "Neutral site \u2014 Protective Stadium"
     },
     {
@@ -44,7 +44,7 @@
       "away_rank": null,
       "home_rank": null,
       "network": "ESPN",
-      "spread": "CLEM -2.5",
+      "spread": "CLEM -3",
       "note": "Neutral site \u2014 Camping World Stadium"
     },
     {
@@ -55,7 +55,7 @@
       "away_rank": 18,
       "home_rank": 17,
       "network": "ESPN",
-      "spread": "ORE -3",
+      "spread": "ORE -3.5",
       "note": "Neutral site \u2014 Alamodome"
     },
     {
@@ -66,7 +66,7 @@
       "away_rank": null,
       "home_rank": 23,
       "network": "ESPN",
-      "spread": "AUB -7.5",
+      "spread": "AUB -10.5",
       "note": "Neutral site \u2014 EverBank Stadium"
     },
     {
@@ -77,7 +77,7 @@
       "away_rank": null,
       "home_rank": 24,
       "network": "ESPN",
-      "spread": "UK -3.5",
+      "spread": "UK -4.5",
       "note": "Neutral site \u2014 Nissan Stadium"
     },
     {
@@ -110,7 +110,7 @@
       "away_rank": null,
       "home_rank": 15,
       "network": "CBS",
-      "spread": "UCLA -6.5",
+      "spread": "UCLA -7.5",
       "note": "Neutral site \u2014 Sun Bowl"
     },
     {
@@ -121,7 +121,7 @@
       "away_rank": 12,
       "home_rank": 21,
       "network": "ESPN",
-      "spread": "USC -1.5",
+      "spread": "MISS -1.5",
       "note": "Neutral site \u2014 Allegiant Stadium"
     },
     {
@@ -187,7 +187,7 @@
       "away_rank": null,
       "home_rank": null,
       "network": "ABC",
-      "spread": "MEM -8.5",
+      "spread": "MEM -10.5",
       "note": "Neutral site \u2014 Gerald J. Ford Stadium"
     },
     {
