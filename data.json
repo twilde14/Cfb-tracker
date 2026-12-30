@@ -1,41 +1,8 @@
 {
-  "generated_at": "2026-12-29T20:35:13+00:00Z",
-  "range_start": "2026-12-29",
-  "range_end": "2027-01-04",
+  "generated_at": "2026-12-30T23:35:54+00:00Z",
+  "range_start": "2026-12-30",
+  "range_end": "2027-01-05",
   "games": [
-    {
-      "id": "401874424",
-      "start_utc": "2026-12-29T19:00Z",
-      "away": "East Carolina",
-      "home": "South Carolina",
-      "away_rank": null,
-      "home_rank": null,
-      "network": "ESPN",
-      "spread": null,
-      "note": "Neutral site \u2014 Protective Stadium"
-    },
-    {
-      "id": "401874425",
-      "start_utc": "2026-12-29T22:30Z",
-      "away": "Oklahoma St",
-      "home": "Clemson",
-      "away_rank": null,
-      "home_rank": null,
-      "network": "ESPN",
-      "spread": "CLEM -5.5",
-      "note": "Neutral site \u2014 Camping World Stadium"
-    },
-    {
-      "id": "401874426",
-      "start_utc": "2026-12-30T02:00Z",
-      "away": "Houston",
-      "home": "Oregon",
-      "away_rank": 18,
-      "home_rank": 17,
-      "network": "ESPN",
-      "spread": "ORE -4.5",
-      "note": "Neutral site \u2014 Alamodome"
-    },
     {
       "id": "401874427",
       "start_utc": "2026-12-30T16:30Z",
@@ -44,7 +11,7 @@
       "away_rank": null,
       "home_rank": 23,
       "network": "ESPN",
-      "spread": "AUB -14",
+      "spread": null,
       "note": "Neutral site \u2014 EverBank Stadium"
     },
     {
@@ -55,7 +22,7 @@
       "away_rank": null,
       "home_rank": 24,
       "network": "ESPN",
-      "spread": "UK -4",
+      "spread": null,
       "note": "Neutral site \u2014 Nissan Stadium"
     },
     {
@@ -66,7 +33,7 @@
       "away_rank": 7,
       "home_rank": 2,
       "network": "TNT",
-      "spread": "UTAH -1.5",
+      "spread": "MIA -1.5",
       "note": "Neutral site \u2014 State Farm Stadium"
     },
     {
@@ -88,7 +55,7 @@
       "away_rank": null,
       "home_rank": 15,
       "network": "CBS",
-      "spread": "UCLA -7.5",
+      "spread": "UCLA -8.5",
       "note": "Neutral site \u2014 Sun Bowl"
     },
     {
@@ -110,7 +77,7 @@
       "away_rank": null,
       "home_rank": null,
       "network": "ESPN",
-      "spread": "MIZ -3",
+      "spread": "MIZ -2.5",
       "note": "Neutral site \u2014 Reliant Stadium"
     },
     {
@@ -165,7 +132,7 @@
       "away_rank": null,
       "home_rank": null,
       "network": "ABC",
-      "spread": "MEM -10",
+      "spread": "MEM -10.5",
       "note": "Neutral site \u2014 Gerald J. Ford Stadium"
     },
     {
@@ -187,7 +154,7 @@
       "away_rank": null,
       "home_rank": null,
       "network": "ABC",
-      "spread": "LSU -6.5",
+      "spread": "LSU -7",
       "note": "Neutral site \u2014 Simmons Bank Liberty Stadium"
     }
   ]
