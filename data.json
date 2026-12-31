@@ -1,41 +1,8 @@
 {
-  "generated_at": "2026-12-30T23:35:54+00:00Z",
-  "range_start": "2026-12-30",
-  "range_end": "2027-01-05",
+  "generated_at": "2026-12-31T20:21:54+00:00Z",
+  "range_start": "2026-12-31",
+  "range_end": "2027-01-06",
   "games": [
-    {
-      "id": "401874427",
-      "start_utc": "2026-12-30T16:30Z",
-      "away": "Louisville",
-      "home": "Auburn",
-      "away_rank": null,
-      "home_rank": 23,
-      "network": "ESPN",
-      "spread": null,
-      "note": "Neutral site \u2014 EverBank Stadium"
-    },
-    {
-      "id": "401874428",
-      "start_utc": "2026-12-30T20:00Z",
-      "away": "Penn State",
-      "home": "Kentucky",
-      "away_rank": null,
-      "home_rank": 24,
-      "network": "ESPN",
-      "spread": null,
-      "note": "Neutral site \u2014 Nissan Stadium"
-    },
-    {
-      "id": "401874299",
-      "start_utc": "2026-12-31T00:30Z",
-      "away": "Miami",
-      "home": "Utah",
-      "away_rank": 7,
-      "home_rank": 2,
-      "network": "TNT",
-      "spread": "MIA -1.5",
-      "note": "Neutral site \u2014 State Farm Stadium"
-    },
     {
       "id": "401874429",
       "start_utc": "2026-12-31T17:00Z",
@@ -44,7 +11,7 @@
       "away_rank": 19,
       "home_rank": null,
       "network": "ESPN",
-      "spread": "FLA -2.5",
+      "spread": null,
       "note": "Neutral site \u2014 Raymond James Stadium"
     },
     {
@@ -55,7 +22,7 @@
       "away_rank": null,
       "home_rank": 15,
       "network": "CBS",
-      "spread": "UCLA -8.5",
+      "spread": null,
       "note": "Neutral site \u2014 Sun Bowl"
     },
     {
@@ -66,7 +33,7 @@
       "away_rank": 12,
       "home_rank": 21,
       "network": "ESPN",
-      "spread": "MISS -3.5",
+      "spread": "MISS -7.5",
       "note": "Neutral site \u2014 Allegiant Stadium"
     },
     {
@@ -77,7 +44,7 @@
       "away_rank": null,
       "home_rank": null,
       "network": "ESPN",
-      "spread": "MIZ -2.5",
+      "spread": "MIZ -3.5",
       "note": "Neutral site \u2014 Reliant Stadium"
     },
     {
@@ -88,7 +55,7 @@
       "away_rank": 11,
       "home_rank": 3,
       "network": "TNT",
-      "spread": "ND -10",
+      "spread": "ND -10.5",
       "note": "Neutral site \u2014 AT&T Stadium"
     },
     {
